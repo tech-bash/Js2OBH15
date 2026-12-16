@@ -1,64 +1,52 @@
-// 
+let arr = [4,5,6,7,8,1,2,3]
+let str = "leetcode"
 
+// let result = [] // array of arrays 2d array
 
-/// matrix -> arrangement of elements in rows and columns form
-let n = 3;
-// let matrix = []
+// //wap to count the number of substrings that will be formed from "leetcode"
+// for(let i = 0; i< arr.length; i++) {
+//         let value = [] // substring
+        
+//     for(let j = i ; j< arr.length; ++j) {
+//         // add the elements in the value array
+//         // value = [...arr[j]]
+//         value.push(arr[j])
+//         result.push([...value])
+//     }
 
-// // matrix.push([0,0,0]) // first row
-// // matrix.push([0,0,0])
-// // matrix.push([0,0,0])
-
-// num = 1
-// for(let row = 1; row <=5; ++row){
-//     // we are at ith row and we want to fill the columns corresponding to that row
-//     let new_row = [] // an array, empty array
-
-//     for(let col =1; col<=n; ++col){
-//         new_row.push(num)
-//         num++;
-//     } // upto n colums elements will be filled
-//     matrix.push(new_row)
 // }
 
+// console.log(result)
 
+//let result = [...arr] // spread operator is giving us copy of the original array
 
-
-
-function index(matrix, r, c, maxi) { // param
-     //console.log(maxi)
-    result = []
-
-    for(let col = 0; col <matrix[0].length; ++col){
-        sum = 0
-        for(let row =0; row<matrix.length; ++row){
-            // if(matrix[row][col] > maxi){
-            //     maxi = matrix[row][col]
-            //     i = row
-            //     j = col
-            // }   
-            
-            sum = sum + matrix[row][col]
-        }    
-        result.push(sum)
-    }
-
-    return result
+let answer = []
+for(let i = 0; i<arr.length; ++i) {
+    let result = []
+    for(let j = i; j<arr.length;++j){
+        result.push(arr[j])
+        answer.push(result.slice())
+    }   
 }
 
-let matrix = [
-    [1, 12, 15, 11],
-    [15, 16, 7 , 8],
-    [19, 18, 14, 8]
-]
+console.log(answer)
 
-console.log(matrix)
+for(let i =0; i<answer.length; ++i){
+     sum = 0
+    for(let j= 0; j<answer[i].length; ++j){
+        sum += answer[i][j]
+    }
+    if(sum == t){
+        result.push(answer[i])
+    }
+}
 
-let maxi = -Infinity;
+ for(int i = 1; i <= n; i *= 2) {
+    for(int j = 1; j <= n; j += i) {
+      // do some O(1) operation
+    }
+  }
 
-let answer = index(matrix, 3, 4, maxi)
+let arr1 = [1,2,3,4,5]
 
-// console.log(matrix.length) // the number of rows you have
-// console.log(matrix[2].length) // the number of columns u have
-
-console.log("array containing the sum of each row-> " + answer)
+console.log(arr[4])
