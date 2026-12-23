@@ -1,35 +1,29 @@
-let arr = [1,2,3,4,5,6,7,8,9,10]
+let arr = [1,1,2,2,2,2,3,3,3,4,4,5,6]
 
-let left = 0;
-let right = arr.length -1
+let nums = new Set(arr);
 
-let target = 9
+// nums.add(5)
+// nums.add(6)
+// nums.add(7)
+// nums.add(7)
+// nums.add(5)
+// nums.add(8)
+// nums.delete(2)
 
-while(left <= right) {
-    let mid = left +  Math.floor((right - left)/2)
+let uniq = [...nums]
 
-    if(arr[mid] === target){
-        console.log("found at, ", mid);
-         break;
-    }
-
-    else if(arr[mid] < target){
-        left = mid + 1;
-    }
-
-    else right = mid -1;
-}
-
-
-
-// for(int i = 1; i <= n; i *= 2) {
-//     for(int j = 1; j <= n; j += i) {
-//       // do some O(1) operation
-//     }
+// for(let i = 0; i<uniq.length; ++i){
+//     console.log(uniq[i])
 // }
 
+console.log(nums)
+console.log(uniq)
 
-left = 0
-right = 10 ^ 9 == 10 ** 9
 
-// consider the case where left = mid + 1
+// how will we iterate the set, because set is treated as an object
+// for(let val of nums) {
+//     console.log(val)
+// }
+
+console.log(nums.size)
+// console.log(nums)
