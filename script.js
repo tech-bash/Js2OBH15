@@ -1,29 +1,36 @@
-let arr = [1,1,2,2,2,2,3,3,3,4,4,5,6]
+// map
 
-let nums = new Set(arr);
+let mp = new Map();
 
-// nums.add(5)
-// nums.add(6)
-// nums.add(7)
-// nums.add(7)
-// nums.add(5)
-// nums.add(8)
-// nums.delete(2)
-
-let uniq = [...nums]
-
-// for(let i = 0; i<uniq.length; ++i){
-//     console.log(uniq[i])
-// }
-
-console.log(nums)
-console.log(uniq)
+mp.set( 1 , "Pavan")
+mp.set(2, "hemant")
+mp.set(1, "shourya")
+mp.set(2, "aamir")
+mp.set(3, "kartik")
 
 
-// how will we iterate the set, because set is treated as an object
-// for(let val of nums) {
-//     console.log(val)
-// }
+for(let [key] of mp) {
+    console.log(mp.get(key))
+}
 
-console.log(nums.size)
-// console.log(nums)
+
+arr = [1,2,3,4,4,4,4,4,5,5,6,6,1,2,1]
+// print me the frequencies of each number in this array
+// 1 - 3
+// 2 - 2
+// 3 - 1
+// let res = new Map();
+// for(let i of arr){
+//     res.set(i, (res.get(i) || 0)+1)
+// }console.log(res)
+
+
+
+let result = [1,2,3,4,4,5,10];
+
+let ans = new Array(11).fill(0)
+// indexes of ans array is my elements of result arrary
+
+ans[result[6]]++ // ans[10] = ans[10] + 1
+
+console.log(ans)
